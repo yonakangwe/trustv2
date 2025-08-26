@@ -1,0 +1,112 @@
+[
+    {
+        "model-name": "TrustCategory",
+        "resource-file": "trust_categories.json",
+        "table-name": "trust_categories"
+    },
+    {
+        "model-name": "Trustee",
+        "resource-file": "trustees.json",
+        "table-name": "trustees"
+    },
+    {
+        "model-name": "TrustPostalAddress",
+        "resource-file": "trust_postal_addresses.json",
+        "table-name": "trust_postal_addresses"
+    },
+    {
+        "model-name": "TrustProposedTitle",
+        "resource-file": "trust_proposed_titles.json",
+        "table-name": "trust_proposed_titles"
+    },
+    {
+        "model-name": "TrustApplicationStep",
+        "resource-file": "trust_application_steps.json",
+        "table-name": "trust_application_steps"
+    },
+    {
+        "model-name": "TrustAttachmentType",
+        "resource-file": "trust_attachment_types.json",
+        "table-name": "trust_attachment_types"
+    },
+    {
+        "model-name": "TrustApplicationAttachment",
+        "resource-file": "trust_application_attachments.json",
+        "table-name": "trust_application_attachments"
+    },
+    {
+        "model-name": "TrustIncorporation",
+        "resource-file": "trust_incorporations.json",
+        "table-name": "trust_incorporations"
+    },
+    {
+        "model-name": "TrustApplicationProgress",
+        "resource-file": "trust_application_progresses.json",
+        "table-name": "application_progress"
+    },
+    {
+        "model-name": "T12Application",
+        "resource-file": "t12_applications.json",
+        "table-name": "t12_applications"
+    },
+    {
+        "model-name": "T13Application",
+        "resource-file": "t13_applications.json",
+        "table-name": "t13_applications"
+    },
+    {
+        "model-name": "T16Application",
+        "resource-file": "t16_applications.json",
+        "table-name": "t16_applications"
+    },
+    {
+        "model-name": "T15Application",
+        "resource-file": "t15_applications.json",
+        "table-name": "t15_applications"
+    },
+    {
+        "model-name": "Report",
+        "resource-file": "reports.json",
+        "table-name": "reports"
+    },
+    {
+        "model-name": "T14Application",
+        "resource-file": "t14_applications.json",
+        "table-name": "t14_applications"
+    },
+    {
+        "model-name": "Certificate",
+        "resource-file": "certificates.json",
+        "table-name": "certificates"
+    },
+    {
+        "model-name": "TrustFoundation",
+        "resource-file": "trust_foundations.json",
+        "table-name": "trust_foundations"
+    },
+    {
+        "model-name": "CertificateLog",
+        "resource-file": "certificate_logs.json",
+        "table-name": "certificate_logs"
+    },
+    {
+        "model-name": "SearchCategory",
+        "resource-file": "search_categories.json",
+        "table-name": "search_categories"
+    },
+    {
+        "model-name": "T17Application",
+        "resource-file": "t17_applications.json",
+        "table-name": "t17_applications"
+    },
+    {
+        "model-name": "SearchApplication",
+        "resource-file": "search_applications.json",
+        "table-name": "search_applications"
+    },
+    {
+        "model-name": "ConsentLandApplication",
+        "resource-file": "consent_land_applications.json",
+        "table-name": "consent_land_applications"
+    }
+]

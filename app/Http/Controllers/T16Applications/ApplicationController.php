@@ -1,0 +1,65 @@
+<?php
+
+namespace App\Http\Controllers\T16Applications;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+use App\Models\TrustApplicationProgress;
+use Yajra\Datatables\Datatables;
+use App\Models\Ward;
+
+class ApplicationController extends Controller
+{
+    /**
+     * Create a new controller instance.
+     *
+     * @return void
+     */
+    public function __construct()
+    {
+        $this->middleware('auth');
+    }
+
+    public function index(){
+
+      $userID = \Auth::Id();
+      $collapse = true;
+      $trustApplicationProgress = TrustApplicationProgress::where('user_id',$userID)
+                               ->where('service_type_id',6)
+                               ->count();
+      return view('applications.t16_applications.notification_change_postal_address.index',compact('trustApplicationProgress','collapse'));
+    }
+
+    public function getData(){
+
+      $trustApplicationProgress = TrustApplicationProgress::join('t16_applications','application_progress.service_id','=','t16_applications.id')
+                                                            ->leftJoin('certificates','t16_applications.application_id','=','certificates.application_id')
+                                                            ->select(['certificates.path','application_progress.service_id','application_progress.progress','t16_applications.box_number','t16_applications.ward_id','t16_applications.submitted_date','application_progress.status','t16_applications.application_request_status','t16_applications.editable','t16_applications.payment_status','t16_applications.application_id'])
+                                                            ->where('application_progress.service_type_id',6)
+                                                            ->where('application_progress.active',1)
+                                                            ->where('application_progress.user_id',\Auth::Id())
+                                                            ->get();
+
+                      return Datatables::of($trustApplicationProgress)
+                            ->editColumn('payment_status',function ($row){
+                                return  $row->payment_status ?  "<span class='badge badge-success'>PAID</span>":"<span class='badge badge-danger'>NOT PAID</span>";
+                              })
+                           ->editColumn('status',function ($row){
+                                 return $row->status ? "<span class='badge badge-success'>Completed</span>" :"<span class='badge badge-primary'>Pending</span>";
+                              })
+                           ->editColumn('application_request_status',function ($row){
+                                return $row->application_request_status ?  "<span class='badge badge-success'>APPROVED</span>":"<span class='badge badge-danger'>NOT APPROVED</span>";
+                              })
+                          ->editColumn('path',function ($row){
+                                return $row->path  != null ? "<a href=".asset($row->path).">Preview</a>" :"--";
+                             })
+                           ->rawColumns(['path','status','payment_status','application_request_status'])
+                           ->addColumn('action',function ($row){
+                                     $applicationID = $row->application_id;
+                                     $paymentStatus = $row->payment_status;
+                                     $approvalStatus = $row->application_request_status;
+                                     return view('includes.partials._rita.actions_t16_application_progress')->with(['editable'=>$row->editable,'id'=>$row->id,'applicationID'=> $applicationID,"paymentStatus"=>$paymentStatus,'approvalStatus'=>$approvalStatus]);
+                            })->make(true);
+    }
+
+}

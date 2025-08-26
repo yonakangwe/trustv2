@@ -1,2 +1,3 @@
-# trustv2
-Trust information Management System
+# trust
+
+Trustees Information Management System

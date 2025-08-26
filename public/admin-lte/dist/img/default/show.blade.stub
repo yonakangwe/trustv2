@@ -1,0 +1,7 @@
+<div class="card">
+    <div class="card-body">
+        <dl class="dl-horizontal">
+[% table_rows %]
+        </dl>
+    </div>
+</div>

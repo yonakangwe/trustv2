@@ -1,0 +1,44 @@
+<?php
+
+namespace [% class_namespace %];
+
+use Illuminate\Foundation\Http\FormRequest;
+use Illuminate\Contracts\Validation\Validator;
+use Illuminate\Http\Exceptions\HttpResponseException;
+[% use_command_placeholder %]
+
+class [% form_request_class %] extends FormRequest
+{
+    /**
+     * Determine if the user is authorized to make this request.
+     *
+     * @return bool
+     */
+    public function authorize()
+    {
+        return [% autherized_boolean %];
+    }
+
+    /**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array
+     */
+    public function rules()
+    {
+        return [
+             [% validation_rules %]
+        ];
+    }
+
+    protected function failedValidation(Validator $validator) {
+        $messages = $validator->errors()->all();
+        throw new HttpResponseException(response()->json([
+          'error' => true,
+          'messages' => $messages
+        ]));
+    }
+
+[% get_data_method %]
+[% upload_method %]
+}

@@ -1,0 +1,1333 @@
+{
+    "fields": [
+        {
+            "name": "annexture_attachment",
+            "labels": {
+                "en": "Annexture Attachment",
+                "sw": "Annexture Attachment"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter annexture attachment here...",
+                "sw": "Enter annexture attachment here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "annexture_attachment",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The annexture attachment of the model.",
+                "sw": "The annexture attachment of the model."
+            }
+        },
+        {
+            "name": "application_payment_status",
+            "labels": {
+                "en": "Application Payment Status",
+                "sw": "Application Payment Status"
+            },
+            "html-type": "checkbox",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "boolean",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "bool",
+            "data-type-params": [],
+            "data-value": "0",
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter application payment status here...",
+                "sw": "Enter application payment status here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "application_payment_status",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The application payment status of the model.",
+                "sw": "The application payment status of the model."
+            }
+        },
+        {
+            "name": "application_request_date",
+            "labels": {
+                "en": "Application Request Date",
+                "sw": "Application Request Date"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "required|string|min:1",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter application request date here...",
+                "sw": "Enter application request date here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "application_request_date",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The application request date of the model.",
+                "sw": "The application request date of the model."
+            }
+        },
+        {
+            "name": "application_request_id",
+            "labels": {
+                "en": "Application Request",
+                "sw": "Application Request"
+            },
+            "html-type": "select",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "required",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                30
+            ],
+            "data-value": null,
+            "is-index": true,
+            "is-unique": true,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": true,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Select application request",
+                "sw": "Select application request"
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": {
+                "name": "applicationRequest",
+                "type": "belongsTo",
+                "params": [
+                    "App\\Models\\ApplicationRequest",
+                    "application_request_id"
+                ],
+                "field": "id"
+            },
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "application_request_id",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The application request of the model.",
+                "sw": "The application request of the model."
+            }
+        },
+        {
+            "name": "application_request_status",
+            "labels": {
+                "en": "Application Request Status",
+                "sw": "Application Request Status"
+            },
+            "html-type": "checkbox",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "boolean",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "bool",
+            "data-type-params": [],
+            "data-value": "0",
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter application request status here...",
+                "sw": "Enter application request status here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "application_request_status",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The application request status of the model.",
+                "sw": "The application request status of the model."
+            }
+        },
+        {
+            "name": "approved_date",
+            "labels": {
+                "en": "Approved Date",
+                "sw": "Approved Date"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter approved date here...",
+                "sw": "Enter approved date here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "approved_date",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The approved date of the model.",
+                "sw": "The approved date of the model."
+            }
+        },
+        {
+            "name": "common_seal_affix",
+            "labels": {
+                "en": "Common Seal Affix",
+                "sw": "Common Seal Affix"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter common seal affix here...",
+                "sw": "Enter common seal affix here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "common_seal_affix",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The common seal affix of the model.",
+                "sw": "The common seal affix of the model."
+            }
+        },
+        {
+            "name": "created_at",
+            "labels": {
+                "en": "Created At",
+                "sw": "Created At"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "",
+            "is-on-index": false,
+            "is-on-show": true,
+            "is-on-form": false,
+            "data-type": "timestamp",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y g:i A",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter created at here...",
+                "sw": "Enter created at here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "created_at",
+            "is-api-visible": false,
+            "api-description": {
+                "en": "The created at of the model.",
+                "sw": "The created at of the model."
+            }
+        },
+        {
+            "name": "deleted_at",
+            "labels": {
+                "en": "Deleted At",
+                "sw": "Deleted At"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "",
+            "is-on-index": false,
+            "is-on-show": true,
+            "is-on-form": false,
+            "data-type": "timestamp",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y g:i A",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter deleted at here...",
+                "sw": "Enter deleted at here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "deleted_at",
+            "is-api-visible": false,
+            "api-description": {
+                "en": "The deleted at of the model.",
+                "sw": "The deleted at of the model."
+            }
+        },
+        {
+            "name": "editable",
+            "labels": {
+                "en": "Editable",
+                "sw": "Editable"
+            },
+            "html-type": "checkbox",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "boolean",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "bool",
+            "data-type-params": [],
+            "data-value": "1",
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter editable here...",
+                "sw": "Enter editable here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "editable",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The editable of the model.",
+                "sw": "The editable of the model."
+            }
+        },
+        {
+            "name": "formt11_attachment",
+            "labels": {
+                "en": "Formt11 Attachment",
+                "sw": "Formt11 Attachment"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter formt11 attachment here...",
+                "sw": "Enter formt11 attachment here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "formt11_attachment",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The formt11 attachment of the model.",
+                "sw": "The formt11 attachment of the model."
+            }
+        },
+        {
+            "name": "id",
+            "labels": {
+                "en": "Id",
+                "sw": "Id"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "",
+            "is-on-index": false,
+            "is-on-show": false,
+            "is-on-form": false,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": true,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": true,
+            "is-auto-increment": true,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter id here...",
+                "sw": "Enter id here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "id",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The id of the model.",
+                "sw": "The id of the model."
+            }
+        },
+        {
+            "name": "incorporation_status",
+            "labels": {
+                "en": "Incorporation Status",
+                "sw": "Incorporation Status"
+            },
+            "html-type": "select",
+            "css-class": "",
+            "options": {
+                "en": {
+                    "INACTIVE": "INACTIVE",
+                    "ACTIVE": "ACTIVE",
+                    "REVOKED": "REVOKED",
+                    "DORMANT": "DORMANT"
+                },
+                "sw": {
+                    "INACTIVE": "INACTIVE",
+                    "ACTIVE": "ACTIVE",
+                    "REVOKED": "REVOKED",
+                    "DORMANT": "DORMANT"
+                }
+            },
+            "html-value": null,
+            "validation": "required",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "enum",
+            "data-type-params": [
+                8
+            ],
+            "data-value": "INACTIVE",
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter incorporation status here...",
+                "sw": "Enter incorporation status here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "incorporation_status",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The incorporation status of the model.",
+                "sw": "The incorporation status of the model."
+            }
+        },
+        {
+            "name": "lands_proposed_body",
+            "labels": {
+                "en": "Lands Proposed Body",
+                "sw": "Lands Proposed Body"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter lands proposed body here...",
+                "sw": "Enter lands proposed body here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "lands_proposed_body",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The lands proposed body of the model.",
+                "sw": "The lands proposed body of the model."
+            }
+        },
+        {
+            "name": "persons_cease_circumstances",
+            "labels": {
+                "en": "Persons Cease Circumstances",
+                "sw": "Persons Cease Circumstances"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter persons cease circumstances here...",
+                "sw": "Enter persons cease circumstances here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "persons_cease_circumstances",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The persons cease circumstances of the model.",
+                "sw": "The persons cease circumstances of the model."
+            }
+        },
+        {
+            "name": "submitted_date",
+            "labels": {
+                "en": "Submitted Date",
+                "sw": "Submitted Date"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter submitted date here...",
+                "sw": "Enter submitted date here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "submitted_date",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The submitted date of the model.",
+                "sw": "The submitted date of the model."
+            }
+        },
+        {
+            "name": "trust_category_id",
+            "labels": {
+                "en": "Trust Category",
+                "sw": "Trust Category"
+            },
+            "html-type": "select",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": true,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": true,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Select trust category",
+                "sw": "Select trust category"
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": {
+                "name": "TrustCategory",
+                "type": "belongsTo",
+                "params": [
+                    "App\\Models\\TrustCategory",
+                    "trust_category_id",
+                    "id"
+                ],
+                "field": "name"
+            },
+            "foreign-constraint": {
+                "field": "trust_category_id",
+                "references": "trust_categories",
+                "on": "id",
+                "on-delete": "no action",
+                "on-update": "no action",
+                "references-model": "App\\Models\\TrustCategory",
+                "is-self-reference": false
+            },
+            "on-store": null,
+            "on-update": null,
+            "api-key": "trust_category_id",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The trust category of the model.",
+                "sw": "The trust category of the model."
+            }
+        },
+        {
+            "name": "trust_category_name",
+            "labels": {
+                "en": "Trust Category Name",
+                "sw": "Trust Category Name"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter trust category name here...",
+                "sw": "Enter trust category name here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "trust_category_name",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The trust category name of the model.",
+                "sw": "The trust category name of the model."
+            }
+        },
+        {
+            "name": "trust_subject",
+            "labels": {
+                "en": "Trust Subject",
+                "sw": "Trust Subject"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable|string|min:0|max:191",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter trust subject here...",
+                "sw": "Enter trust subject here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "trust_subject",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The trust subject of the model.",
+                "sw": "The trust subject of the model."
+            }
+        },
+        {
+            "name": "trustees_appointed_by",
+            "labels": {
+                "en": "Trustees Appointed By",
+                "sw": "Trustees Appointed By"
+            },
+            "html-type": "select",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "nullable",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [
+                191
+            ],
+            "data-value": null,
+            "is-index": true,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": true,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Select trustees appointed by",
+                "sw": "Select trustees appointed by"
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": {
+                "name": "trusteesAppointedBy",
+                "type": "belongsTo",
+                "params": [
+                    "App\\Models\\TrusteesAppointedBy",
+                    "trustees_appointed_by"
+                ],
+                "field": "id"
+            },
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "trustees_appointed_by",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The trustees appointed by of the model.",
+                "sw": "The trustees appointed by of the model."
+            }
+        },
+        {
+            "name": "updated_at",
+            "labels": {
+                "en": "Updated At",
+                "sw": "Updated At"
+            },
+            "html-type": "text",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "",
+            "is-on-index": false,
+            "is-on-show": true,
+            "is-on-form": false,
+            "data-type": "timestamp",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": false,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": true,
+            "is-header": false,
+            "is-unsigned": false,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "j/n/Y g:i A",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Enter updated at here...",
+                "sw": "Enter updated at here..."
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": null,
+            "foreign-constraint": null,
+            "on-store": null,
+            "on-update": null,
+            "api-key": "updated_at",
+            "is-api-visible": false,
+            "api-description": {
+                "en": "The updated at of the model.",
+                "sw": "The updated at of the model."
+            }
+        },
+        {
+            "name": "user_id",
+            "labels": {
+                "en": "User",
+                "sw": "User"
+            },
+            "html-type": "select",
+            "css-class": "",
+            "options": {},
+            "html-value": null,
+            "validation": "required",
+            "is-on-index": true,
+            "is-on-show": true,
+            "is-on-form": true,
+            "data-type": "string",
+            "data-type-params": [],
+            "data-value": null,
+            "is-index": true,
+            "is-unique": false,
+            "is-primary": false,
+            "comment": null,
+            "is-nullable": false,
+            "is-header": false,
+            "is-unsigned": true,
+            "is-auto-increment": false,
+            "is-inline-options": false,
+            "is-date": false,
+            "date-format": "",
+            "cast-as": "",
+            "placeholder": {
+                "en": "Select user",
+                "sw": "Select user"
+            },
+            "delimiter": "; ",
+            "range": [],
+            "foreign-relation": {
+                "name": "User",
+                "type": "belongsTo",
+                "params": [
+                    "App\\Models\\User",
+                    "user_id",
+                    "id"
+                ],
+                "field": "name"
+            },
+            "foreign-constraint": {
+                "field": "user_id",
+                "references": "users",
+                "on": "id",
+                "on-delete": "no action",
+                "on-update": "no action",
+                "references-model": "App\\Models\\User",
+                "is-self-reference": false
+            },
+            "on-store": null,
+            "on-update": null,
+            "api-key": "user_id",
+            "is-api-visible": true,
+            "api-description": {
+                "en": "The user of the model.",
+                "sw": "The user of the model."
+            }
+        }
+    ],
+    "relations": [
+        {
+            "name": "t12Application",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\T12Application",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "id"
+        },
+        {
+            "name": "t14Application",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\T14Application",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "id"
+        },
+        {
+            "name": "t15Application",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\T15Application",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "id"
+        },
+        {
+            "name": "t16Application",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\T16Application",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "id"
+        },
+        {
+            "name": "t17Application",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\T17Application",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "id"
+        },
+        {
+            "name": "trustee",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\Trustee",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "created_at"
+        },
+        {
+            "name": "trustPostalAddress",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\TrustPostalAddress",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "active"
+        },
+        {
+            "name": "trustProposedTitle",
+            "type": "hasOne",
+            "params": [
+                "App\\Models\\TrustProposedTitle",
+                "trust_incorporation_id",
+                "id"
+            ],
+            "field": "title"
+        }
+    ],
+    "indexes": [],
+    "auto-manage-created-and-updated-at": true,
+    "table-name": "trust_incorporations",
+    "protection": {
+        "is-model-protected": false,
+        "is-controller-protected": false,
+        "is-api-resource-protected": false,
+        "is-api-resource-collection-protected": false,
+        "is-api-documentation-protected": false,
+        "is-api-documentation-controller-protected": false,
+        "is-form-request-protected": false,
+        "is-languages-protected": false,
+        "is-form-view-protected": false,
+        "is-index-view-protected": false,
+        "is-create-view-protected": false,
+        "is-edit-view-protected": false,
+        "is-show-view-protected": false
+    },
+    "api-documentation": {
+        "access_token_with_bearer": {
+            "en": "The access token prefixed with the \"Bearer \" key word.",
+            "sw": "The access token prefixed with the \"Bearer \" key word."
+        },
+        "index_route_description": {
+            "en": "Retrieve existing trust incorporations.",
+            "sw": "Retrieve existing trust incorporations."
+        },
+        "index_route_response_description": {
+            "en": "The API's response will be JSON based data. The JSON object will be structured as follow",
+            "sw": "The API's response will be JSON based data. The JSON object will be structured as follow"
+        },
+        "the_key_is_the_model_property_and_the_value_is_the_model_value": {
+            "en": "The array's key is the trust incorporation property name where the value is the assigned value to the retrieved trust incorporation.",
+            "sw": "The array's key is the trust incorporation property name where the value is the assigned value to the retrieved trust incorporation."
+        },
+        "link_to_retrieve_first_page": {
+            "en": "Link to retrieve first page.",
+            "sw": "Link to retrieve first page."
+        },
+        "link_to_retrieve_last_page": {
+            "en": "Link to retrieve last page.",
+            "sw": "Link to retrieve last page."
+        },
+        "link_to_retrieve_previous_page": {
+            "en": "Link to retrieve previous page.",
+            "sw": "Link to retrieve previous page."
+        },
+        "link_to_retrieve_next_page": {
+            "en": "Link to retrieve next page.",
+            "sw": "Link to retrieve next page."
+        },
+        "the_number_of_current_page": {
+            "en": "The number of current page.",
+            "sw": "The number of current page."
+        },
+        "the_index_of_the_first_retrieved_item": {
+            "en": "The index of first retrieved trust incorporation.",
+            "sw": "The index of first retrieved trust incorporation."
+        },
+        "the_number_of_the_last_page": {
+            "en": "The number of the last page.",
+            "sw": "The number of the last page."
+        },
+        "the_base_link_to_the_resource": {
+            "en": "The base link to the api resource.",
+            "sw": "The base link to the api resource."
+        },
+        "the_number_of_models_per_page": {
+            "en": "The number of trust incorporations per page.",
+            "sw": "The number of trust incorporations per page."
+        },
+        "the_index_of_the_last_retrieved_item": {
+            "en": "The index of last retrieved trust incorporation.",
+            "sw": "The index of last retrieved trust incorporation."
+        },
+        "the_total_of_available_pages": {
+            "en": "The total of the available pages.",
+            "sw": "The total of the available pages."
+        },
+        "store_route_description": {
+            "en": "Create new trust incorporation.",
+            "sw": "Create new trust incorporation."
+        },
+        "store_route_response_description": {
+            "en": "The API's response will be JSON based data. The JSON object will be structured as follow",
+            "sw": "The API's response will be JSON based data. The JSON object will be structured as follow"
+        },
+        "update_route_description": {
+            "en": "Update existsing trust incorporation.",
+            "sw": "Update existsing trust incorporation."
+        },
+        "update_route_response_description": {
+            "en": "The API's response will be JSON based data. The JSON object will be structured as follow",
+            "sw": "The API's response will be JSON based data. The JSON object will be structured as follow"
+        },
+        "show_route_description": {
+            "en": "Retrieve existsing trust incorporation.",
+            "sw": "Retrieve existsing trust incorporation."
+        },
+        "show_route_response_description": {
+            "en": "The API's response will be JSON based data. The JSON object will be structured as follow",
+            "sw": "The API's response will be JSON based data. The JSON object will be structured as follow"
+        },
+        "the_id_of_model_to_retrieve": {
+            "en": "The unique id of the trust incorporation to retrieve",
+            "sw": "The unique id of the trust incorporation to retrieve"
+        },
+        "destroy_route_description": {
+            "en": "Delete existsing trust incorporation.",
+            "sw": "Delete existsing trust incorporation."
+        },
+        "destroy_route_response_description": {
+            "en": "The API's response will be JSON based data. The JSON object will be structured as follow",
+            "sw": "The API's response will be JSON based data. The JSON object will be structured as follow"
+        },
+        "the_id_of_model_to_delete": {
+            "en": "The id of the trust incorporation to delete.",
+            "sw": "The id of the trust incorporation to delete."
+        },
+        "general_description": {
+            "en": "Allows you to list, create, edit, show and delete trust incorporations.",
+            "sw": "Allows you to list, create, edit, show and delete trust incorporations."
+        },
+        "indicate_whether_the_request_was_successful_or_not": {
+            "en": "Indicate whether the request was successful or not.",
+            "sw": "Indicate whether the request was successful or not."
+        },
+        "the_id_of_the_model": {
+            "en": "The id of the trust incorporation.",
+            "sw": "The id of the trust incorporation."
+        },
+        "this_parameter_must_be_present_in_the_request": {
+            "en": "This parameter must be present in the request.",
+            "sw": "This parameter must be present in the request."
+        },
+        "the_request_failed_validation": {
+            "en": "The request failed validation.",
+            "sw": "The request failed validation."
+        },
+        "list_of_the_invalid_errors": {
+            "en": "List of the invalid errors.",
+            "sw": "List of the invalid errors."
+        },
+        "the_requested_model_does_not_exists": {
+            "en": "The requested trust incorporation does not exists.",
+            "sw": "The requested trust incorporation does not exists."
+        },
+        "the_user_does_not_have_permission_to_access_the_requested_resource": {
+            "en": "User does not have permission to access the requested resource.",
+            "sw": "User does not have permission to access the requested resource."
+        }
+    }
+}
